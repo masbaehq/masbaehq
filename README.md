@@ -1,8 +1,8 @@
 <img width="100%" alt="Ahmad Baehaqi - Web, Mobile, Backend Developer" src="./hero.svg" />
 
-Halo, saya Baehaqi. Mahasiswa yang mengerjakan aplikasi web dan mobile, kebanyakan berawal dari tugas kuliah.
+Halo, saya Baehaqi. Mahasiswa asal Salatiga, Jawa Tengah, yang mengerjakan aplikasi web dan mobile, kebanyakan berawal dari tugas kuliah.
 
-<img width="100%" alt="Profil: Ahmad Baehaqi, mahasiswa, web dan mobile developer, Laravel dan Flutter" src="./profil.svg" />
+<img width="100%" alt="Profil: Ahmad Baehaqi, mahasiswa asal Salatiga, Jawa Tengah, web dan mobile developer, Laravel dan Flutter" src="./profil.svg" />
 
 <img width="100%" alt="Web: PHP, Laravel, JavaScript, React, Next.js, HTML, CSS. Mobile: Flutter, Dart, SQLite. Backend: Node.js, Express, Python, FastAPI, PostgreSQL." src="./skills.svg" />
 
